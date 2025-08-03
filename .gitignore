@@ -1,0 +1,8 @@
+# Ignore object files
+*.o
+
+# Ignore executable
+jchip8
+
+# Ignore SDL library
+SDL3*
